@@ -1,40 +1,32 @@
-**IT Professional | Tech & Security Learner** 
+<div align="center">
 
-IT professional with 4+ years of experience working in healthcare IT environments. I enjoy figuring out how things work, troubleshooting complex issues, connecting systems, and finding better ways to keep infrastructure running smoothly and securely.
+```text
+jacob@coobzie ─────────────────────────────────────
+OS: ........................... Windows 11, Linux (WSL)
+Role: ......................... IT Support
+Certs: ........................ CompTIA Security+
+Goal: ......................... Machine Learning → AI Security
+Languages: .................... Python, Bash
+Tools: ........................ VS Code, Git, [add yours]
+Focus: ........................ Security fundamentals, ML basics
+- Contact ───────────────────────────────────────────────
+LinkedIn: ..................... in/jacob-j-984097266
+GitHub: ....................... coobzie
+```
 
-I'm especially interested in cybersecurity, identity and access management, AI security and governance, and LLM's/ML. This is my personal page for hands-on learning.
+</div>
 
-This GitHub is where I keep some of my personal projects, experiments, and things I'm working on as I continue growing my skills in IT and cybersecurity.
+<div align="center">
 
+![Stats](https://github-readme-stats.vercel.app/api?username=coobzie&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=coobzie&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000)
 
----
+</div>
 
-### Education, Certifications & Learning Tracks
-*   **CompTIA Security+** 
-*   **CompTIA CySA+** *(Active Study Track)*
-*   **SC-200** *(Active Study Track)*
-*   **ISC2 Essentials of Cloud Computing** 
-*   **Continuous Skill Building:** Python for IT Automation (DataCamp) & PowerShell Automation 
+### 🔭 What I'm working on
+- Building a security-first foundation before moving into machine learning
+- Learning Python and ML fundamentals through small hands-on projects
+- Exploring how AI systems get attacked and defended
 
----
-
-### Hands-On Technical Focus
-
-| Domain | Tools, Technologies & Frameworks |
-| :--- | :--- |
-| **System Diagnostics & Triage** | Root Cause Analysis, SOP & Documentation Architecture, Jira, Microsoft Loop |
-| **Identity & Access Control** | Azure AD (Entra ID), Active Directory, Microsoft 365, Google Admin |
-| **Endpoint Engineering** | Microsoft Intune, Hexnode MDM, OS Deployment & Hardening, Splashtop |
-| **Automation & Tooling** | Python Scripting, PowerShell Scripting |
-
----
-
-### Personal Tech Labs & Repositories
-
-DMV Airspace Monitor with Squawk alerts - https://github.com/coobzie/dmv-airspace-monitor
-
----
-
-
-### Connect & Collaborate
-*   **LinkedIn:** www.linkedin.com/in/jacob-j-984097266 
+### 📫 Connect
+[LinkedIn](https://linkedin.com/in/jacob-j-984097266)

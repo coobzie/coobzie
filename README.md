@@ -1,17 +1,15 @@
-<div align="center">
-
 ```text
-jacob@coobzie ─────────────────────────────────────
-OS: ........................... Windows 11, Linux (WSL)
-Role: ......................... IT Support
-Certs: ........................ CompTIA Security+
-Goal: ......................... Machine Learning → AI Security
-Languages: .................... Python, Bash
-Tools: ........................ VS Code, Git, [add yours]
-Focus: ........................ Security fundamentals, ML basics
-- Contact ───────────────────────────────────────────────
-LinkedIn: ..................... in/jacob-j-984097266
-GitHub: ....................... coobzie
+jacob@coobzie ────────────────────────────────────
+OS: ............ Windows 11, Linux (WSL)
+Role: .......... IT Support
+Certs: ......... CompTIA Security+
+Goal: .......... Machine Learning → AI Security
+Languages: ..... Python, Bash
+Tools: ......... VS Code, Git
+Focus: ......... Security fundamentals, ML basics
+- Contact ──────────────────────────────────────
+LinkedIn: ...... in/jacob-j-984097266
+GitHub: ........ coobzie
 ```
 
 </div>

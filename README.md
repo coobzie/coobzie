@@ -22,7 +22,7 @@ GitHub: ........ coobzie
 </div>
 
 ### Current goals!
-- Building a security-first foundation before moving into machine learning
+- Building a security-first foundation and learning the basics of LLM/ML to pivot into a technical AI Security and Governance speciality. 
 - Learning Python and ML fundamentals through small hands-on projects
 - Exploring how AI systems get attacked and defended
 

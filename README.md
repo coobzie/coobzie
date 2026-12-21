@@ -21,10 +21,10 @@ GitHub: ........ coobzie
 
 </div>
 
-### 🔭 What I'm working on
+### Current goals!
 - Building a security-first foundation before moving into machine learning
 - Learning Python and ML fundamentals through small hands-on projects
 - Exploring how AI systems get attacked and defended
 
-### 📫 Connect
+### Connect with me :)
 [LinkedIn](https://linkedin.com/in/jacob-j-984097266)

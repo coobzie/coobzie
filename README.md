@@ -16,8 +16,7 @@ GitHub: ........ coobzie
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=coobzie&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=coobzie&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000)
+![Insights](https://github-profiles-insights.vercel.app/api/insight?username=coobzie&theme=radical&graph=true&languages=true&streak=true&stats=true)
 
 </div>
 

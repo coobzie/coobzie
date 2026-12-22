@@ -5,7 +5,7 @@ Role: .......... IT Analyst
 Certs: ......... CompTIA Security+
 Goal: .......... Machine Learning → AI Security
 Languages: ..... Python, Bash
-Tools: ......... VS Code, Git, VMBox
+Tools: ......... VS Code, Git, VMBox, Claude Code
 Focus: ......... Security fundamentals, ML basics
 - Contact ──────────────────────────────────────
 LinkedIn: ...... in/jacob-j-984097266

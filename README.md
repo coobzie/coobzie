@@ -1,11 +1,11 @@
 ```text
 jacob@coobzie ────────────────────────────────────
 OS: ............ Windows 11, Linux (WSL)
-Role: .......... IT Support
+Role: .......... IT Analyst
 Certs: ......... CompTIA Security+
 Goal: .......... Machine Learning → AI Security
 Languages: ..... Python, Bash
-Tools: ......... VS Code, Git
+Tools: ......... VS Code, Git, VMBox
 Focus: ......... Security fundamentals, ML basics
 - Contact ──────────────────────────────────────
 LinkedIn: ...... in/jacob-j-984097266

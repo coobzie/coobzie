@@ -6,7 +6,7 @@ Certs: ......... CompTIA Security+
 Goal: .......... Machine Learning → AI Security
 Languages: ..... Python, Bash
 Tools: ......... VS Code, Git, VMBox, Claude Code
-Focus: ......... Security fundamentals, ML basics
+Focus: ......... AI Governance + Security, Automation
 - Contact ──────────────────────────────────────
 LinkedIn: ...... in/jacob-j-984097266
 GitHub: ........ coobzie
